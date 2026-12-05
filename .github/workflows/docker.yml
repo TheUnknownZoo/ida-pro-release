@@ -28,7 +28,7 @@ on:
         type: string
         default: "9.4"
       source_ref:
-        description: Branch, tag, or commit in nguyenthdat/ida-pro
+        description: Branch, tag, or commit
         required: true
         type: string
         default: main
